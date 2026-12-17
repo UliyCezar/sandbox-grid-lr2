@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
+
+# Файлы, которые создаёт игра
+world_save.json
+*.log
+records.csv
