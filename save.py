@@ -1,4 +1,3 @@
-# save.py
 # ЛР 2. Сохранение и загрузка мира (JSON), лог (game.log), результаты (records.csv).
 
 import csv
